@@ -1,48 +1,54 @@
 # RepairLens AI
 
-**AI-Powered Intelligent Appliance Diagnosis and Repair Platform**
+**AI-powered appliance fault detection, diagnosis, and repair guidance.**
 
-## About
+RepairLens AI is a planned web and mobile platform that aims to help users understand appliance problems using image, audio, and text-based symptom analysis. It will provide explainable diagnostic guidance and repair recommendations, with appropriate safety warnings and technician escalation for tasks that require professional service.
 
-RepairLens AI is an intelligent application designed to identify appliance faults, analyze symptoms, and provide AI-powered repair recommendations.
+## Planned capabilities
 
-The platform aims to make appliance troubleshooting more accessible through image analysis, audio analysis, and natural language processing.
-
-## Main Features
-
-- AI-powered appliance fault detection
-- Image-based fault analysis
-- Audio-based abnormal sound analysis
+- Appliance and issue registration
+- Image-based visual inspection support
+- Audio-based abnormal-sound analysis
 - Text-based symptom analysis
-- Intelligent repair recommendations
-- Repair history management
-- Real-time repair tracking
-- Web and mobile applications
+- AI-assisted diagnostic reports with uncertainty indicators
+- Repair guidance and safety-aware technician escalation
+- Repair history and real-time status tracking
+- Web and mobile experiences
 
-## Technology Stack
+## Planned technology stack
 
-- React
-- React Native
-- Node.js
-- Express.js
-- Python
-- FastAPI
-- MongoDB
-- Artificial Intelligence
+- Web: React + TypeScript
+- Mobile: React Native + Expo
+- API: Node.js + Express
+- AI service: Python + FastAPI
+- Database: MongoDB
+- Real-time updates: Socket.IO
+- Version control: Git and GitHub
 
-## Project Structure
+Technology choices may be refined during implementation.
 
-- frontend/ – Web application
-- mobile/ – Mobile application
-- backend/ – Backend and AI services
-- database/ – Database resources
-- docs/ – Project documentation
-- tests/ – Testing resources
+## Repository structure
 
-## Development Status
+```text
+frontend/          Web application
+mobile/            Mobile application
+backend/api/       Main backend API
+backend/ai-engine/ AI services
+database/          Database resources and scripts
+docs/              Architecture, diagrams, reports, and journal
+tests/             Automated and manual tests
+```
 
-Project initialization.
+## Development status
 
-## Author
+**Stage:** Project initialization.
 
-RepairLens AI Development Project
+See [Development Journal](docs/journal/DEVELOPMENT_JOURNAL.md) for the development log.
+
+## Safety note
+
+AI-generated findings are informational and may be uncertain. The application must not encourage users to open, modify, or repair hazardous electrical, gas, battery, or other high-risk components. Such cases should be escalated to qualified technicians.
+
+## License
+
+A license will be selected before public distribution.
